@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Curriculum vitae of Agape Dimas, cybersecurity student and full-stack developer.">
+  <title>Agape Dimas — Curriculum Vitae</title>
+  <style>
+    :root{--ink:#13243a;--blue:#1678a6;--gold:#a66f12;--line:#ccd6df}
+    *{box-sizing:border-box}
+    body{margin:0;background:#eef3f7;color:var(--ink);font-family:Arial,sans-serif;line-height:1.45}
+    .toolbar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 24px;background:#fff;border-bottom:1px solid var(--line)}
+    .toolbar a{color:var(--ink);text-decoration:none;font-weight:700}
+    .toolbar button{border:0;border-radius:8px;background:var(--blue);color:#fff;padding:10px 14px;font-weight:700;cursor:pointer}
+    .cv{width:min(900px,calc(100% - 32px));margin:24px auto;background:#fff;padding:48px 52px;box-shadow:0 12px 35px #1d35452b}
+    header{display:grid;grid-template-columns:1fr auto;gap:20px;border-bottom:3px solid var(--ink);padding-bottom:22px}
+    h1{margin:0;font-size:42px;letter-spacing:-1px}h2{margin:30px 0 10px;color:var(--blue);font-size:18px;text-transform:uppercase;letter-spacing:1.5px;border-bottom:1px solid var(--line);padding-bottom:7px}
+    h3{margin:0;font-size:16px}.role{color:var(--gold);font-weight:700;margin-top:4px}.contact{text-align:right;font-size:13px}.contact a{color:var(--ink)}
+    p{margin:7px 0}.summary{margin:14px 0 0}.item{margin:14px 0}.meta{color:#607080;font-size:13px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+    ul{margin:7px 0 0;padding-left:20px}.chips{display:flex;flex-wrap:wrap;gap:7px}.chip{border:1px solid var(--line);border-radius:999px;padding:5px 9px;font-size:12px}
+    @media(max-width:620px){header{grid-template-columns:1fr}.contact{text-align:left}.cv{width:100%;margin:0;padding:28px 20px}.grid{grid-template-columns:1fr}.toolbar{padding:10px 14px}}
+    @media print{@page{size:A4;margin:14mm}.toolbar{display:none}.cv{width:100%;margin:0;padding:0;box-shadow:none}.item{break-inside:avoid}body{background:#fff}a{text-decoration:none}}
+  </style>
+</head>
+<body>
+  <nav class="toolbar" aria-label="CV actions">
+    <a href="index.html.html">← Back to portfolio</a>
+    <button type="button" onclick="window.print()">Print / Save as PDF</button>
+  </nav>
+  <main class="cv">
+    <header>
+      <div><h1>Agape Dimas</h1><div class="role">Cybersecurity Student · Full-Stack Developer · Founder</div></div>
+      <address class="contact">Nigeria (Zaria / Biu)<br><a href="mailto:agapelovedimas5@gmail.com">agapelovedimas5@gmail.com</a><br><a href="tel:+2349014963191">09014963191</a><br><a href="https://linkedin.com/in/agape-dimas">linkedin.com/in/agape-dimas</a></address>
+    </header>
+
+    <h2>Professional Summary</h2>
+    <p class="summary">Disciplined cybersecurity student and web developer with experience in cybersecurity training, front-end and back-end web technologies, threat awareness, and venture building. Alumnus of Nigerian Military School, Zaria, bringing structured problem-solving, resilience, leadership, and teamwork to technical work.</p>
+
+    <h2>Education</h2>
+    <div class="item"><h3>BSc. Cyber Security</h3><div class="meta">Nigerian Army University Biu (NAUB), Borno State · 2022/2023 – Present</div><p>Faculty of Computing, Department of Cyber Security. Admitted into 200 Level. Academic focus: network defense, cryptography, digital forensics, secure software architecture, and cyber threat intelligence.</p></div>
+    <div class="item"><h3>Secondary Education</h3><div class="meta">Nigerian Military School (NMS), Zaria · Alumnus</div><p>Foundation in leadership, teamwork, discipline, physical resilience, and academic development.</p></div>
+
+    <h2>Experience & Leadership</h2>
+    <div class="item"><h3>Cybersecurity & Web Development Virtual Intern</h3><div class="meta">Space Age Tech Innovation Hub · February 2025 – May 2025</div><ul><li>Completed intensive cybersecurity training and practical projects.</li><li>Designed, built, and secured front-end and back-end web technologies.</li><li>Received a certificate of completion signed by CTO Victor Akinnibosun.</li></ul></div>
+    <div class="item"><h3>Founder — Next Level</h3><div class="meta">Innovation · Performance · Success</div><p>Building a forward-looking digital solutions and performance initiative focused on software systems, efficient workflows, and scalable technology execution.</p></div>
+    <div class="item"><h3>Creator — Unixpress</h3><div class="meta">Academic Publishing & Technology Platform</div><p>Developing educational resources and digital publishing tools for students and scholars.</p></div>
+
+    <h2>Credentials</h2>
+    <div class="item"><h3>Deep Web and Cybersecurity</h3><div class="meta">EC-Council Continuing Education · 30 September 2024 · Certificate No. 362736 · 4 hours</div></div>
+    <div class="item"><h3>Cybersecurity Awareness Day 2025 Participant</h3><div class="meta">Nigerian Army University Biu · Theme: “Think Before You Click – Building a cyber aware NAUB community”</div></div>
+
+    <div class="grid">
+      <section><h2>Technical Skills</h2><div class="chips"><span class="chip">Deep Web & OSINT</span><span class="chip">Network Security</span><span class="chip">Threat Intelligence</span><span class="chip">Risk Mitigation</span><span class="chip">HTML5 & CSS3</span><span class="chip">JavaScript</span><span class="chip">Tailwind CSS</span><span class="chip">APIs & Authentication</span><span class="chip">Secure Web Architecture</span></div></section>
+      <section><h2>Professional Strengths</h2><div class="chips"><span class="chip">Leadership</span><span class="chip">Teamwork</span><span class="chip">Strategic Planning</span><span class="chip">Problem Solving</span><span class="chip">Collaboration</span><span class="chip">Technical Communication</span></div></section>
+    </div>
+  </main>
+</body>
+</html>
