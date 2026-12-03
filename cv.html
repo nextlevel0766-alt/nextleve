@@ -12,7 +12,11 @@
     .toolbar{position:sticky;top:0;z-index:2;display:flex;justify-content:space-between;gap:12px;align-items:center;padding:12px 24px;background:#fff;border-bottom:1px solid var(--line)}
     .toolbar a{color:var(--ink);text-decoration:none;font-weight:700}
     .toolbar button{border:0;border-radius:8px;background:var(--blue);color:#fff;padding:10px 14px;font-weight:700;cursor:pointer}
+    .toolbar a:focus-visible,.toolbar button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+    .skip-link{position:absolute;left:-9999px;top:12px;z-index:3;background:var(--blue);color:#fff;padding:10px 14px;border-radius:8px}
+    .skip-link:focus{left:12px}
     .cv{width:min(900px,calc(100% - 32px));margin:24px auto;background:#fff;padding:48px 52px;box-shadow:0 12px 35px #1d35452b}
+    .cv a{overflow-wrap:anywhere}
     header{display:grid;grid-template-columns:1fr auto;gap:20px;border-bottom:3px solid var(--ink);padding-bottom:22px}
     h1{margin:0;font-size:42px;letter-spacing:-1px}h2{margin:30px 0 10px;color:var(--blue);font-size:18px;text-transform:uppercase;letter-spacing:1.5px;border-bottom:1px solid var(--line);padding-bottom:7px}
     h3{margin:0;font-size:16px}.role{color:var(--gold);font-weight:700;margin-top:4px}.contact{text-align:right;font-size:13px}.contact a{color:var(--ink)}
@@ -23,11 +27,12 @@
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#cv-content">Skip to CV</a>
   <nav class="toolbar" aria-label="CV actions">
-    <a href="index.html.html">← Back to portfolio</a>
-    <button type="button" onclick="window.print()">Print / Save as PDF</button>
+    <a href="index.html">← Back to portfolio</a>
+    <button id="print-cv" type="button">Print / Save as PDF</button>
   </nav>
-  <main class="cv">
+  <main class="cv" id="cv-content">
     <header>
       <div><h1>Agape Dimas</h1><div class="role">Cybersecurity Student · Full-Stack Developer · Founder</div></div>
       <address class="contact">Nigeria (Zaria / Biu)<br><a href="mailto:agapelovedimas5@gmail.com">agapelovedimas5@gmail.com</a><br><a href="tel:+2349014963191">09014963191</a><br><a href="https://linkedin.com/in/agape-dimas">linkedin.com/in/agape-dimas</a></address>
@@ -54,5 +59,8 @@
       <section><h2>Professional Strengths</h2><div class="chips"><span class="chip">Leadership</span><span class="chip">Teamwork</span><span class="chip">Strategic Planning</span><span class="chip">Problem Solving</span><span class="chip">Collaboration</span><span class="chip">Technical Communication</span></div></section>
     </div>
   </main>
+  <script>
+    document.getElementById('print-cv').addEventListener('click', () => window.print());
+  </script>
 </body>
 </html>
